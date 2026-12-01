@@ -23,3 +23,7 @@ jobs:
   auto-update:
     uses: defenseunicorns/uds-common/.github/workflows/callable-auto-update.yaml@807de6f4efca9f51ee5e8d3e466d5f089c9eaab8 # v1.34.1
     secrets: inherit # Inherits all secrets from the parent workflow.
+    with:
+      # Release publishes to ghcr.io/byronlowry/uds/podinfo, so look there.
+      packagePrefix: uds
+      privatePackagePrefix: private/uds

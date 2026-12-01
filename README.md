@@ -23,7 +23,7 @@ See [configuration](./docs/configuration.md) for Zarf package values, defaults, 
 
 ## Releases
 
-Released packages are available in [GHCR](https://github.com/byronlowry/homelab-uds-podinfo/pkgs/container/podinfo).
+Released packages are available in [GHCR](https://github.com/users/byronlowry/packages/container/package/uds%2Fpodinfo).
 
 ### Verify a Package
 
@@ -32,7 +32,7 @@ Packages are signed using [Zarf's Keyless Signing](https://docs.zarf.dev/ref/pac
 To verify a package, follow the below example:
 
 ```bash
-uds zarf package verify "oci://ghcr.io/byronlowry/podinfo:6.9.2-uds.0-upstream" \
+uds zarf package verify "oci://ghcr.io/byronlowry/uds/podinfo:6.9.2-uds.0-upstream" \
   --certificate-identity "https://github.com/byronlowry/homelab-uds-podinfo/.github/workflows/release.yaml@refs/heads/main" \
   --certificate-oidc-issuer "https://token.actions.githubusercontent.com"
 ```
