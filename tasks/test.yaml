@@ -30,7 +30,7 @@ tasks:
       - description: "Podinfo unauthenticated ingress redirects to UDS SSO"
         maxRetries: 30
         cmd: |
-          set -euo pipefail
+          set -eu
           headers=$(mktemp)
           trap 'rm -f "$headers"' EXIT
           status=$(curl --max-redirs 0 -D "$headers" -o /dev/null -sS -w '%{http_code}' https://podinfo.uds.dev/)
