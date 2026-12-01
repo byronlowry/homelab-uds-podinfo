@@ -6,6 +6,7 @@ name: Auto Update
 on:
   schedule:
     - cron: 0 14 * * * # daily at 8 AM Central (CST = UTC−6)
+  workflow_dispatch: # run on demand, for example to check a fix
 
 # Permissions for the GITHUB_TOKEN used by the workflow.
 permissions:
