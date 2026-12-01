@@ -16,7 +16,7 @@ See [Verify a Package](../README.md#verify-a-package) in the README for the firs
 
 ```hcl
 package "podinfo" {
-  source = "oci://ghcr.io/byronlowry/podinfo:<version>-<flavor>"
+  source = "oci://ghcr.io/byronlowry/uds/podinfo:<version>-<flavor>"
 
   signature_verification {
     keyless {
@@ -32,7 +32,7 @@ package "podinfo" {
 ```yaml
 packages:
   - name: "podinfo"
-    repository: ghcr.io/byronlowry/podinfo
+    repository: ghcr.io/byronlowry/uds/podinfo
     ref: <version>-<flavor>
     keylessVerification:
       certificateIdentity: https://github.com/byronlowry/homelab-uds-podinfo/.github/workflows/release.yaml@refs/heads/main
